@@ -148,6 +148,7 @@ export const TOOLS = [
     { name: "Muovi LSL interface", kind: "Rust", line: "Streams the OT Bioelettronica Muovi EMG device into Lab Streaming Layer in real time.", links: [gh("muovi-lsl-interface"), ["Docs", "https://raulsimpetru.github.io/muovi-lsl-interface/"]] },
     { name: "Sessantaquattro LSL interface", kind: "Rust", line: "Streams the OT Bioelettronica Sessantaquattro into Lab Streaming Layer in real time.", links: [gh("sessantaquattro-lsl-interface"), ["Docs", "https://raulsimpetru.github.io/sessantaquattro-lsl-interface/sessantaquattro_lsl_interface"]] },
     { name: "napari-cotrack", kind: "Python · napari plugin", line: "Label keypoints on a few frames; CoTracker3 tracks them through the rest of the video.", links: [gh("napari-cotrack")] },
+    { name: "bleed", kind: "Blood · library", line: "Finds Bluetooth Low Energy devices and reads their data on macOS, Windows, Linux and Android. Based on Python’s bleak.", links: [gh("bleed"), ["Website", "https://simpetru.com/bleed/"]] },
   ] },
   { label: "Research workflow", items: [
     { name: "Zotero Library MCP", kind: "Python", mcp: true, line: "Lets Claude, Codex and ChatGPT add papers and books to Zotero by DOI, arXiv ID or ISBN, and manage collections and tags.", links: [gh("zotero-library-mcp")] },
